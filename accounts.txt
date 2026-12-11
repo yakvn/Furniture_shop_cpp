@@ -1,0 +1,4 @@
+admin;Главный администратор;adcea44ffcf410c3;admin;approved
+user1;Яковин Антон Александрович;ce66a7c8e5a90dc3;user;approved
+i_ivanov;Иванов Иван Иванович;e5e0e53e07e0f03b;user;approved
+p_petrov;Петров Петр Петрович;6ebee64f427cdb03;user;approved

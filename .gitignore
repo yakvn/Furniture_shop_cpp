@@ -1,0 +1,6 @@
+x64/
+*.obj
+*.exe
+*.o
+*.vcxproj.user
+report_*.txt
